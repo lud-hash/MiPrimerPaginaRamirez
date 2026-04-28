@@ -1,0 +1,1 @@
+{% extends 'blog/base.html' %}{% block contenido %}<h2>Resultados: {{query}}</h2><ul>{% for p in posts %}<li>{{p.titulo}}</li>{% endfor %}</ul>{% endblock %}

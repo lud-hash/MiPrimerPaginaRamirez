@@ -1,0 +1,15 @@
+
+<header>
+    <a href="{% url 'inicio' %}">Inicio</a> | 
+    <a href="{% url 'agregar_autor' %}">Autor</a> | 
+    <a href="{% url 'agregar_categoria' %}">Cat</a> | 
+    <a href="{% url 'agregar_post' %}">Post</a> | 
+    <a href="{% url 'buscar_post' %}">Buscar</a> | 
+    
+    <a href="{% url 'lista_posts' %}" style="font-weight: bold; color: green;">Ver Lista de Posts</a>
+</header>
+
+<hr>
+
+{% block contenido %}
+{% endblock %}

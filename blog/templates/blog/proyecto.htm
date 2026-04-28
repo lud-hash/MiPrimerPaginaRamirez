@@ -1,0 +1,13 @@
+<h1>Lista de Entradas del Blog</h1>
+<ul>
+    {% for p in posts %}
+        <li>
+            <strong>{{ p.titulo }}</strong> - {{ p.fecha }} <br>
+            {{ p.contenido }}
+        </li>
+    {% empty %}
+        <li>No hay posts todavía.</li>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'inicio' %}">Volver al inicio</a>
