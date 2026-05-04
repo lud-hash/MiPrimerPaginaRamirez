@@ -10,3 +10,5 @@ urlpatterns = [
     
     path('lista/', views.lista_posts, name='lista_posts'),
 ]
+
+# Cambio para forzar commit
